@@ -24,7 +24,7 @@ This repository is a collection of mini-games developed using **Java**. Each pro
 |:---:|---|---|---|
 | 01 | 🎯 Number Guessing Game | Guess the hidden number | Coming soon |
 | 02 | ✊ Rock Paper Scissors | Play against the computer | Coming soon |
-| 03 | 🎮 Tic Tac Toe | Classic two-player game | Coming soon |
+| 03 | 🎮 Tic Tac Toe | Classic two-player game | Compeleted! |
 | 04 | 🧩 Quiz Game | Test your knowledge | Coming soon |
 | 05 | 👻 Hangman | Guess the hidden word | Coming soon |
 
